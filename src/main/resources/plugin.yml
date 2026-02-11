@@ -1,0 +1,5 @@
+name: ${project.name}
+main: net.mctitan.commands.EasyCommands
+version: ${project.version}
+api-version: 1.21
+folia-supported: true
